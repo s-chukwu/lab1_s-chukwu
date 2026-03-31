@@ -62,11 +62,19 @@ If you failed any formative assignments, the one with the highest weight gets fl
 **Output looks like this:**
 
 ```
---- TRANSCRIPT RESULTS ---
-Status:    PASSED
-GPA:       3.845
-Final Grd: 76.90
-Formative: 74.0% | Summative: 81.2%
+Assignment                | Category | Grade %  | Weight  | Final Weight
+---------------------------------------------------------------------------
+Group Coding Lab          | FA       | 100.0    | 30.0    | 30.00
+Discussion Forum          | FA       | 45.0     | 15.0    | 6.75
+General Quiz              | FA       | 51.0     | 15.0    | 7.65
+Pre-Summative             | SA       | 55.0     | 10.0    | 5.50
+Individual Lab            | SA       | 90.0     | 30.0    | 27.00
+---------------------------------------------------------------------------
+Formatives (60)                                          | 44.40
+Summatives (40)                                          | 32.50
+GPA                                                      | 3.845
+---------------------------------------------------------------------------
+Status: PASSED
 Available for resubmission: Discussion Forum
 ```
 
